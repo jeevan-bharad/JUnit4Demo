@@ -11,6 +11,7 @@ public class CalculatorService {
         return a+b;
     }
 
+    
     public static int sum(int ...numbers){
        int sum =0;
         for(int i :numbers)
